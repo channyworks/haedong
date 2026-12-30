@@ -4876,13 +4876,25 @@
         "from_year": 645,
         "to_year": 645,
         "basis": "record"
+      },
+      {
+        "faction_id": "sil",
+        "from_year": 647,
+        "to_year": 647,
+        "basis": "record"
+      },
+      {
+        "faction_id": "sil",
+        "from_year": 662,
+        "to_year": 662,
+        "basis": "record"
       }
     ],
     "house_id": "sil-gaya-kim",
     "roles": [
       "장군"
     ],
-    "bio": "660년 신라군을 이끌고 황산벌에서 계백의 백제군과 싸웠다.",
+    "bio": "647년 백제 의직의 공격을 물리쳤다. 660년 신라군을 이끌고 황산벌에서 계백의 백제군과 싸웠다. 662년 김인문·김양도 등과 함께 평양으로 군량을 수송하라는 명을 받았다.",
     "stats": {
       "leadership": 91,
       "martial": 86,
@@ -4929,6 +4941,39 @@
         "claim": null,
         "excerpt": null,
         "type": "기록"
+      },
+      {
+        "title": "삼국사기 권5 신라본기5 진덕여왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_005_0030_0080",
+        "locator": "진덕여왕 원년(647) 10월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "백제군이 무산·감물·동잠 세 성을 포위하자 왕이 유신을 보내 막게 했으며 신라군이 반격했다.",
+        "excerpt": null,
+        "type": "기록"
+      },
+      {
+        "title": "삼국사기 권28 백제본기6 의자왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_028_0020_0130",
+        "locator": "의자왕 7년(647) 10월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "신라 장군 유신이 병사들을 독려해 의직의 군대를 크게 물리쳤다.",
+        "excerpt": null,
+        "type": "기록"
+      },
+      {
+        "title": "삼국사기 권6 신라본기6 문무왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_006_0020_0160",
+        "locator": "문무왕 2년(662) 1월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "문무왕이 유신·인문·양도 등 아홉 장군에게 평양으로 군량을 운반하라고 명했다.",
+        "excerpt": null,
+        "type": "기록"
       }
     ],
     "availability": [
@@ -4937,8 +4982,16 @@
         645
       ],
       [
+        647,
+        647
+      ],
+      [
         660,
         660
+      ],
+      [
+        662,
+        662
       ]
     ],
     "skills": [],
@@ -4949,7 +5002,8 @@
     "legacy_id": "yusin",
     "legacy_site": "maeri",
     "notes": [
-      "생몰년 필드는 연표 참고값이며 열전의 확인 등급과 별도로 판본 대조가 필요하다."
+      "생몰년 필드는 연표 참고값이며 열전의 확인 등급과 별도로 판본 대조가 필요하다.",
+      "647년 10월 기사에서 신라본기는 무산·감물·동잠 세 성의 포위를, 백제본기는 무산성 아래 주둔과 감물·동잠 두 성의 공격을 기록한다."
     ]
   },
   {
@@ -5185,13 +5239,19 @@
         "from_year": 660,
         "to_year": 660,
         "basis": "record"
+      },
+      {
+        "faction_id": "sil",
+        "from_year": 669,
+        "to_year": 669,
+        "basis": "record"
       }
     ],
     "house_id": "sil-gaya-kim",
     "roles": [
       "장군"
     ],
-    "bio": "660년 황산벌 전투에 참전한 신라 장군. 반굴의 아버지다.",
+    "bio": "660년 황산벌 전투에 참전한 신라 장군. 반굴의 아버지다. 669년 각간으로서 파진찬 김양도와 함께 당에 사죄하기 위해 파견됐다.",
     "stats": {
       "leadership": null,
       "martial": null,
@@ -5214,12 +5274,27 @@
         "claim": "황산벌에서 김유신과 계백이 대치하고 흠순·반굴이 참전",
         "excerpt": null,
         "type": "기록"
+      },
+      {
+        "title": "삼국사기 권6 신라본기6 문무왕기",
+        "url": "https://db.history.go.kr/item/compareViewer.do?levelId=sg_006r_0020_0940",
+        "locator": "문무왕 9년(669) 5월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문·국역 비교",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "신라는 각간 흠순과 파진찬 양도를 당에 보내 사죄하게 했다.",
+        "excerpt": null,
+        "type": "기록"
       }
     ],
     "availability": [
       [
         660,
         660
+      ],
+      [
+        669,
+        669
       ]
     ],
     "skills": [],
