@@ -1698,6 +1698,112 @@
     ]
   },
   {
+    "person_id": "baek-의직",
+    "name_ko": "의직",
+    "name_original": "義直",
+    "aliases": [],
+    "birth_range": null,
+    "death_range": null,
+    "origin": "baek",
+    "affiliations": [
+      {
+        "faction_id": "baek",
+        "from_year": 647,
+        "to_year": 647,
+        "basis": "record"
+      },
+      {
+        "faction_id": "baek",
+        "from_year": 648,
+        "to_year": 648,
+        "basis": "record"
+      },
+      {
+        "faction_id": "baek",
+        "from_year": 660,
+        "to_year": 660,
+        "basis": "record"
+      }
+    ],
+    "house_id": null,
+    "roles": [
+      "장군",
+      "좌평"
+    ],
+    "bio": "백제 장군 의직은 647년 감물성과 동잠성을 공격하다 김유신의 군대에 패했다. 이듬해에는 신라 서쪽의 요거성(腰車城) 등 십여 성을 함락했다. 『삼국유사』는 660년 의자왕이 방어책을 묻자 좌평 의직이 당군과 먼저 싸우자고 건의했다고 전한다.",
+    "stats": {
+      "leadership": null,
+      "martial": null,
+      "intelligence": null,
+      "politics": null,
+      "charisma": null
+    },
+    "stats_provenance": {
+      "kind": "unknown"
+    },
+    "historicity": "A",
+    "sources": [
+      {
+        "title": "삼국사기 권28 백제본기6 의자왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_028_0020_0130",
+        "locator": "의자왕 7년(647) 10월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문·교감",
+        "accessed_on": "2026-12-27",
+        "status": "checked",
+        "claim": "장군 의직이 무산성 아래에 주둔해 감물·동잠 두 성을 공격했고 김유신에게 패했다.",
+        "excerpt": null,
+        "type": "기록"
+      },
+      {
+        "title": "삼국사기 권28 백제본기6 의자왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_028_0020_0140",
+        "locator": "의자왕 8년(648) 3월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-27",
+        "status": "checked",
+        "claim": "의직이 신라 서쪽 변경의 요거(腰車) 등 십여 성을 빼앗았다.",
+        "excerpt": null,
+        "type": "기록"
+      },
+      {
+        "title": "삼국유사 권1 기이1 태종춘추공",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sy_001_0020_0360_0100",
+        "locator": "경신년(660) 나당 연합군의 백제 침공에 대한 대책 논의",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-27",
+        "status": "checked",
+        "claim": "좌평 의직이 당군과 먼저 결전하자는 의견을 냈다고 전한다.",
+        "excerpt": null,
+        "type": "기록"
+      }
+    ],
+    "availability": [
+      [
+        647,
+        647
+      ],
+      [
+        648,
+        648
+      ],
+      [
+        660,
+        660
+      ]
+    ],
+    "skills": [],
+    "origins": [
+      "new_research"
+    ],
+    "legacy_id": null,
+    "legacy_site": null,
+    "notes": [
+      "647년 백제본기는 감물·동잠을 공격 대상으로 적었다. 교감주에 인용된 신라본기는 무산을 포함해 세 성을 든다.",
+      "648년 기사에서 腰車는 원문 화면 제목에 요차성, 국역에 요거성으로 표시된다.",
+      "의자왕의 아우라는 설은 확인되지 않았다. 생몰년과 660년 이후의 행적도 미상이다. 『삼국유사』의 발언은 후대의 서술이다."
+    ]
+  },
+  {
     "person_id": "진법자",
     "name_ko": "진법자",
     "name_original": null,
@@ -2653,6 +2759,71 @@
     "legacy_site": "ansi",
     "notes": [
       "기존 안시성 분기 B에는 가상 배역이 있다. 네 가지 능력값은 기존 시연용이다."
+    ]
+  },
+  {
+    "person_id": "gog-고정의",
+    "name_ko": "고정의",
+    "name_original": "高正義",
+    "aliases": [
+      "髙正義"
+    ],
+    "birth_range": null,
+    "death_range": null,
+    "origin": "gog",
+    "affiliations": [
+      {
+        "faction_id": "gog",
+        "from_year": 645,
+        "to_year": 645,
+        "basis": "record"
+      }
+    ],
+    "house_id": null,
+    "roles": [
+      "대로",
+      "군사 자문"
+    ],
+    "bio": "645년 안시성으로 향하던 고연수에게 고구려의 대로 고정의는 당군과의 결전을 미루고 기습 부대를 보내 보급로를 끊자고 건의했다. 고연수는 이 건의를 받아들이지 않고 진군했다.",
+    "stats": {
+      "leadership": null,
+      "martial": null,
+      "intelligence": null,
+      "politics": null,
+      "charisma": null
+    },
+    "stats_provenance": {
+      "kind": "unknown"
+    },
+    "historicity": "A",
+    "sources": [
+      {
+        "title": "삼국사기 권21 고구려본기9 보장왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_021_0020_0211",
+        "locator": "보장왕 4년(645) 고연수가 진격하다",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-27",
+        "status": "checked",
+        "claim": "대로 고정의(髙正義)가 장기 대치와 당군의 군량 수송로 차단을 제안했고 고연수가 따르지 않았다.",
+        "excerpt": null,
+        "type": "기록"
+      }
+    ],
+    "availability": [
+      [
+        645,
+        645
+      ]
+    ],
+    "skills": [],
+    "origins": [
+      "new_research"
+    ],
+    "legacy_id": null,
+    "legacy_site": null,
+    "notes": [
+      "원문의 髙正義를 高正義로 표준화했다. 대로(對盧)의 제도적 성격에는 이견이 있어 대대로(大對盧)와 구분했다.",
+      "생몰년과 가계, 645년 전후의 행적은 확인되지 않았다."
     ]
   },
   {
@@ -4459,6 +4630,170 @@
     "legacy_id": null,
     "legacy_site": null,
     "notes": []
+  },
+  {
+    "person_id": "sil-김양도",
+    "name_ko": "김양도",
+    "name_original": "金良圖",
+    "aliases": [
+      "良圖"
+    ],
+    "birth_range": null,
+    "death_range": [
+      670,
+      670
+    ],
+    "origin": "sil",
+    "affiliations": [
+      {
+        "faction_id": "sil",
+        "from_year": 660,
+        "to_year": 660,
+        "basis": "record"
+      },
+      {
+        "faction_id": "sil",
+        "from_year": 662,
+        "to_year": 662,
+        "basis": "record"
+      },
+      {
+        "faction_id": "sil",
+        "from_year": 668,
+        "to_year": 668,
+        "basis": "record"
+      },
+      {
+        "faction_id": "sil",
+        "from_year": 669,
+        "to_year": 669,
+        "basis": "record"
+      },
+      {
+        "faction_id": "sil",
+        "from_year": 670,
+        "to_year": 670,
+        "basis": "record"
+      }
+    ],
+    "house_id": null,
+    "roles": [
+      "장군",
+      "대당총관",
+      "사신"
+    ],
+    "bio": "660년 부여 당평백제국비에 우무위중랑장으로 이름을 남겼다. 662년 김유신·김인문 등과 함께 평양에 군량을 수송하라는 명을 받았다. 668년 대당총관에 임명됐고, 669년 김흠순과 함께 사죄사로 당에 갔다. 『삼국사기』 문무왕 10년(670) 기사는 김양도가 당에 억류돼 옥사했다고 전한다.",
+    "stats": {
+      "leadership": null,
+      "martial": null,
+      "intelligence": null,
+      "politics": null,
+      "charisma": null
+    },
+    "stats_provenance": {
+      "kind": "unknown"
+    },
+    "historicity": "A",
+    "sources": [
+      {
+        "title": "부여 당평백제국비",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=gskh_008_0010_0030_0020",
+        "locator": "현경 5년(660) 제3면(북면) 27행",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 교감판독문",
+        "accessed_on": "2026-12-27",
+        "status": "checked",
+        "claim": "명단에 우무위중랑장(右武衛中郞將) 김양도(金良圖)가 보인다.",
+        "excerpt": null,
+        "type": "금석문"
+      },
+      {
+        "title": "삼국사기 권6 신라본기6 문무왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_006_0020_0160",
+        "locator": "문무왕 2년(662) 1월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-27",
+        "status": "checked",
+        "claim": "김유신·김인문·양도 등 아홉 장군이 평양으로 군량을 운반하라는 명을 받았다.",
+        "excerpt": null,
+        "type": "기록"
+      },
+      {
+        "title": "삼국사기 권6 신라본기6 문무왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_006_0020_0780",
+        "locator": "문무왕 8년(668) 6월 21일",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-27",
+        "status": "checked",
+        "claim": "대아찬 양도가 대당총관(大幢揔管)에 임명됐다.",
+        "excerpt": null,
+        "type": "기록"
+      },
+      {
+        "title": "삼국사기 권6 신라본기6 문무왕기",
+        "url": "https://db.history.go.kr/item/compareViewer.do?levelId=sg_006r_0020_0940",
+        "locator": "문무왕 9년(669) 5월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문·국역 비교",
+        "accessed_on": "2026-12-27",
+        "status": "checked",
+        "claim": "파진찬 양도와 각간 흠순이 당에 사죄하기 위해 파견됐다.",
+        "excerpt": null,
+        "type": "기록"
+      },
+      {
+        "title": "삼국사기 권6 신라본기6 문무왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_006_0020_0970",
+        "locator": "문무왕 10년(670) 정월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문·교감",
+        "accessed_on": "2026-12-27",
+        "status": "checked",
+        "claim": "흠순의 귀국은 허락됐으나 양도는 당에 억류되어 옥사했다. 교감주에 艮과 良의 판본 차이가 있다.",
+        "excerpt": null,
+        "type": "기록"
+      },
+      {
+        "title": "삼국사기 권44 열전4 김인문전 부록 양도",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_044_0070_0010",
+        "locator": "김인문전 뒤 양도 해찬 기사",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문·교감",
+        "accessed_on": "2026-12-27",
+        "status": "checked",
+        "claim": "양도가 당에 여섯 차례 다녀갔고 서경에서 사망했다고 전한다. 자세한 행적은 전하지 않는다고 덧붙였다.",
+        "excerpt": null,
+        "type": "기록"
+      }
+    ],
+    "availability": [
+      [
+        660,
+        660
+      ],
+      [
+        662,
+        662
+      ],
+      [
+        668,
+        668
+      ],
+      [
+        669,
+        669
+      ],
+      [
+        670,
+        670
+      ]
+    ],
+    "skills": [],
+    "origins": [
+      "new_research"
+    ],
+    "legacy_id": null,
+    "legacy_site": null,
+    "notes": [
+      "출생년과 구체적인 가계는 미상이다. 660년 비문의 당식 관직만으로 당에 귀순했다고 볼 수 없다.",
+      "670년 기사의 艮圖는 다른 판본의 良圖와 대조해 같은 인물로 보았다. 사망년은 본기 기사 연도를 따랐으며 정확한 사망일은 미상이다."
+    ]
   },
   {
     "person_id": "김용춘",

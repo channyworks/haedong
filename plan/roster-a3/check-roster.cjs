@@ -62,3 +62,34 @@ for(const p of delta) {
 }
 for(const name of ['신성','사택지적']){q.enter(name);assert.equal(list.children.filter(e=>e.tag==='button').length,0);}
 console.log('PASS | DOM test double: 3 dialogs, 10 source links, 84 year checks, 2 exclusions, legacy IDs and sites');
+
+// The optional patch must change only the three requested search results.
+const supplement = process.argv.includes('--supplement');
+const selects = nodes.filter(e => e.tag === 'select');
+const [faction, basis, , grade] = selects;
+q.enter('');
+grade.enter('A');
+assert.equal(list.children.length,48);
+const results = () => list.children.filter(e => e.tag === 'button').map(e => e.textContent);
+for (const [name, expected] of [
+  ['김유신', supplement ? [645,647,660,662] : [645,660]],
+  ['김흠순', supplement ? [660,669] : [660]],
+]) {
+  q.enter(name);
+  for (let year=644; year<=671; year++) {
+    y.enter(year);
+    assert.deepEqual(results(),expected.includes(year) ? [name] : [],name+' '+year);
+  }
+}
+for (const [year, first, other] of [[647,'의직','김유신'],[662,'김양도','김유신'],[669,'김양도','김흠순']]) {
+  q.enter('');
+  y.enter(year);
+  assert(results().includes(first));
+  assert.equal(results().includes(other),supplement,other+' '+year);
+  faction.enter('sil');
+  basis.enter('service');
+  assert.equal(results().includes(other),supplement,other+' service '+year);
+  faction.enter('');
+  basis.enter('origin');
+}
+console.log('PASS | '+(supplement ? 'supplement' : 'base')+' | 56 year checks, 3 pairs, 3 affiliation filters');

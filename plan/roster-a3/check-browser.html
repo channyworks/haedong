@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<title>해동연의 도감 회귀 검사</title>
+<h1>도감 검색과 상세 창</h1>
+<p><a href="?base">202명 편입본 검사</a> · <a href="?supplement">활동 연도 보강본 검사</a></p>
+<pre id="report" aria-live="polite"></pre>
+<script>
+"use strict";
+const extra = location.search === "?supplement";
+const log = line => document.querySelector("#report").textContent += line + "\n";
+const check = (ok, name) => { if (!ok) throw Error(name); };
+const years = {
+  고정의:[645], 의직:[647,648,660], 김양도:[660,662,668,669,670],
+  김유신:extra ? [645,647,660,662] : [645,660], 김흠순:extra ? [660,669] : [660],
+};
+function test(frame) {
+  const win = frame.contentWindow;
+  const doc = win.document;
+  const one = selector => doc.querySelector(selector);
+  const query = one(".history-filters input[type=search]");
+  const year = one(".history-filters input[type=number]");
+  const filters = doc.querySelectorAll(".history-filters select");
+  const buttons = () => [...doc.querySelectorAll(".history-roster button")];
+  const names = () => buttons().map(b => b.firstChild.textContent);
+  const set = (el,val) => {
+    el.value = val;
+    el.dispatchEvent(new win.Event("input",{bubbles:true}));
+  };
+  check(buttons().length===202,"전체 인원");
+  check(doc.documentElement.scrollWidth<=win.innerWidth,"페이지 가로 넘침");
+  set(filters[3],"A");
+  check(buttons().length===48,"A 등급");
+  for (const [name, active] of Object.entries(years)) {
+    const p = win.haedongHistoryData.characters.find(item => item.name_ko===name);
+    for (const term of [p.name_original,...p.aliases,name]) {
+      set(query,term);
+      check(names().length===1 && names()[0]===name,term);
+    }
+    buttons()[0].click();
+    const dialog = one("dialog.history-dialog[open]");
+    check(dialog.querySelector("h2").textContent===name,name);
+    check(dialog.scrollWidth<=dialog.clientWidth,name+" 상세 가로 넘침");
+    const links = [...dialog.querySelectorAll('a[href^="https:"]')].map(el=>el.href);
+    check(JSON.stringify(links)===JSON.stringify(p.sources.map(s=>s.url).filter(Boolean)),name+" 출처");
+    dialog.querySelector("button").click();
+    for (let n=644;n<=671;n++) {
+      set(year,n);
+      check(buttons().length===Number(active.includes(n)),name+" "+n);
+    }
+    set(year,"");
+  }
+  set(query,"");
+  for (const [n,a,b] of [[647,"의직","김유신"],[662,"김양도","김유신"],[669,"김양도","김흠순"]]) {
+    set(year,n);
+    check(names().includes(a) && names().includes(b)===extra,n+" 동시 검색");
+    set(filters[0],"sil");
+    set(filters[1],"service");
+    check(names().includes(b)===extra,n+" 신라 소속");
+    set(filters[0],"");
+    set(filters[1],"origin");
+  }
+  set(year,"");
+  set(filters[3],"");
+}
+log(extra ? "활동 연도 보강본" : "202명 편입본");
+for (const width of [1280,390]) {
+  const frame = document.createElement("iframe");
+  frame.width=width;
+  frame.height=844;
+  frame.title=width+"px 도감";
+  frame.onload=()=>{
+    try {
+      test(frame);
+      log("PASS "+width+"px · 상세 5명 · 연도 140건 · 동시 검색 3건 · 소속 3건");
+    } catch (e) {
+      log("FAIL "+width+"px "+e.message);
+    }
+  };
+  frame.src="../../scenario-preview/index.html#people";
+  document.body.append(frame);
+}
+</script>
+</html>
