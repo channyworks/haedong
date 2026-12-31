@@ -24,7 +24,7 @@ class Element {
 const view = new Element('section');
 global.window={};
 global.document={body:new Element('body'), getElementById:()=>view,
-  createElement:tag=>new Element(tag),querySelector:()=>null};
+  createElement:tag=>new Element(tag), createElementNS:(_,tag)=>new Element(tag), querySelector:()=>null};
 global.Option=class extends Element {
   constructor(label,value){super('option'); this.textContent=label; this.value=value;}
 };
@@ -40,7 +40,10 @@ window.haedongHistory.render('people');
 const nodes=view.all();
 const q=nodes.find(e=>e.type==='search'), y=nodes.find(e=>e.type==='number');
 const list=nodes.find(e=>e.className==='history-roster');
-assert.equal(list.children.length,202);
+const current = process.argv.includes('--current');
+const canonical = require(path.join(dir,'../data/history/characters.json'));
+assert.deepEqual(characters,canonical);
+assert.equal(list.children.length,current ? canonical.length : 202);
 for(const p of delta) {
   assert.deepEqual(characters.find(x=>x.person_id===p.person_id),p);
   for (const term of [p.name_original,...p.aliases,p.name_ko]){
@@ -64,12 +67,12 @@ for(const name of ['신성','사택지적']){q.enter(name);assert.equal(list.chi
 console.log('PASS | DOM test double: 3 dialogs, 10 source links, 84 year checks, 2 exclusions, legacy IDs and sites');
 
 // The optional patch must change only the three requested search results.
-const supplement = process.argv.includes('--supplement');
+const supplement = current || process.argv.includes('--supplement');
 const selects = nodes.filter(e => e.tag === 'select');
 const [faction, basis, , grade] = selects;
 q.enter('');
 grade.enter('A');
-assert.equal(list.children.length,48);
+assert.equal(list.children.length,current ? canonical.filter(p=>p.historicity==='A').length : 48);
 const results = () => list.children.filter(e => e.tag === 'button').map(e => e.textContent);
 for (const [name, expected] of [
   ['김유신', supplement ? [645,647,660,662] : [645,660]],
@@ -93,3 +96,55 @@ for (const [year, first, other] of [[647,'의직','김유신'],[662,'김양도',
   basis.enter('origin');
 }
 console.log('PASS | '+(supplement ? 'supplement' : 'base')+' | 56 year checks, 3 pairs, 3 affiliation filters');
+
+// Check the current edition without changing the two historical snapshot counts.
+if (current) {
+  y.enter('');
+  for (const level of ['A','B','C','U']) {
+    grade.enter(level);
+    const expected = canonical.filter(p => p.historicity===level).map(p => p.name_ko);
+    assert.deepEqual(results().sort(),expected.sort(),level);
+  }
+  grade.enter('A');
+  const reviewed = [
+    ['yunchung','baek',642], ['uija','baek',641,642,645],
+    ['김춘추','sil',642,654], ['seondeok','sil',632,642,645,647],
+    ['영류왕','gog',618,642],
+  ];
+  for (const [id,origin,...years] of reviewed) {
+    const p = canonical.find(item=>item.person_id===id);
+    assert.equal(p.historicity,'A',id);
+    for (const term of [p.name_original,...p.aliases,p.name_ko]) {
+      q.enter(term);
+      assert.deepEqual(results(),[p.name_ko],term);
+    }
+    list.children[0].events.click();
+    const dialog = document.body.children.at(-1);
+    assert(dialog.open);
+    const links = dialog.all().filter(el=>el.tag==='a' && el.href.startsWith('https://')).map(el=>el.href);
+    assert.deepEqual(links,p.sources.map(s=>s.url));
+    assert(p.sources.some(s=>s.status==='checked' && s.claim && s.locator && s.url));
+    basis.enter('service');
+    faction.enter(origin);
+    for (const year of years) {
+      y.enter(year);
+      assert.deepEqual(results(),[p.name_ko],id+' '+year);
+    }
+    if (id==='영류왕' || id==='yunchung') {
+      for (const year of id==='영류왕' ? [617,619,641,643] : [641,643]) {
+        y.enter(year);
+        assert.deepEqual(results(),[],id+' '+year);
+      }
+    }
+    y.enter('');
+    faction.enter('');
+    basis.enter('origin');
+    q.enter('');
+  }
+  y.enter(642);
+  for (const [id] of reviewed) {
+    const name = canonical.find(p=>p.person_id===id).name_ko;
+    assert.equal(results().filter(n=>n===name).length,1,name);
+  }
+  console.log('PASS | current grade lists, 5 promotions, source links, 642 cohort, year and service filters');
+}

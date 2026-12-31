@@ -1441,7 +1441,7 @@
   {
     "person_id": "yunchung",
     "name_ko": "윤충",
-    "name_original": null,
+    "name_original": "允忠",
     "aliases": [],
     "birth_range": null,
     "death_range": null,
@@ -1458,7 +1458,7 @@
     "roles": [
       "장군"
     ],
-    "bio": "백제 장군으로 대야성을 공격해 함락시켰다.",
+    "bio": "642년 백제 장군 윤충은 군사를 이끌고 신라 대야성을 함락했다. 의자왕은 그 공을 인정해 말과 곡식을 내렸다.",
     "stats": {
       "leadership": null,
       "martial": null,
@@ -1469,18 +1469,29 @@
     "stats_provenance": {
       "kind": "unknown"
     },
-    "historicity": "U",
+    "historicity": "A",
     "sources": [
       {
-        "title": "삼국사기 · 김춘추와 대야성",
-        "url": "https://db.history.go.kr/id/sg_041r_0020_0130",
-        "locator": "642",
-        "edition": "국사편찬위원회 한국 고대 사료 DB",
-        "accessed_on": null,
-        "status": "candidate",
-        "claim": null,
+        "title": "삼국사기 권28 백제본기6 의자왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_028_0020_0060",
+        "locator": "의자왕 2년(642) 8월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "의자왕이 장군 윤충을 보내 신라 대야성을 공격하게 하고 그 공을 포상했다.",
         "excerpt": null,
-        "type": "정사"
+        "type": "기록"
+      },
+      {
+        "title": "삼국사기 권5 신라본기5 선덕왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_005_0020_0320",
+        "locator": "선덕왕 11년(642) 8월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "백제 장군 윤충이 대야성을 함락했고 신라의 품석·죽죽·용석 등이 죽었다.",
+        "excerpt": null,
+        "type": "기록"
       }
     ],
     "availability": [
@@ -1638,7 +1649,7 @@
     "roles": [
       "군주"
     ],
-    "bio": "당의 원정을 계기로 신라의 성들을 공격했다고 백제본기에 기록된다.",
+    "bio": "641년 무왕을 이어 백제 왕위에 올랐다. 642년 윤충을 보내 대야성을 공격했다. 645년에는 신라가 당의 고구려 원정에 군사를 보낸 틈에 신라의 일곱 성을 빼앗았다.",
     "stats": {
       "leadership": 80,
       "martial": 67,
@@ -1651,27 +1662,49 @@
       "primary": "repository_preview",
       "legacy_diplomacy": 76
     },
-    "historicity": "U",
+    "historicity": "A",
     "sources": [
       {
-        "title": "삼국사기 · 의자왕 5년",
-        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_028r_0020_0120",
-        "locator": "645",
-        "edition": "국사편찬위원회 한국 고대 사료 DB",
-        "accessed_on": null,
-        "status": "candidate",
-        "claim": null,
+        "title": "삼국사기 권28 백제본기6 의자왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_028_0020_0010",
+        "locator": "의자왕 즉위(641) 3월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "무왕이 죽자 태자였던 의자왕이 왕위를 이었다.",
         "excerpt": null,
-        "type": "정사"
+        "type": "기록"
       },
       {
-        "title": "삼국사기 백제본기",
-        "url": "https://db.history.go.kr/ancient/",
-        "locator": null,
-        "edition": "국사편찬위원회 한국 고대 사료 DB",
-        "accessed_on": null,
-        "status": "candidate",
-        "claim": null,
+        "title": "삼국사기 권28 백제본기6 의자왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_028_0020_0060",
+        "locator": "의자왕 2년(642) 8월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "의자왕이 장군 윤충을 보내 신라 대야성을 공격하게 하고 그 공을 포상했다.",
+        "excerpt": null,
+        "type": "기록"
+      },
+      {
+        "title": "삼국사기 권28 백제본기6 의자왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_028_0020_0120",
+        "locator": "의자왕 5년(645) 5월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "당 태종의 고구려 원정과 신라의 병력 동원 소식을 들은 의자왕이 신라의 일곱 성을 빼앗았다.",
+        "excerpt": null,
+        "type": "기록"
+      },
+      {
+        "title": "삼국사기 권5 신라본기5 선덕왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_005_0020_0440",
+        "locator": "선덕왕 14년(645) 5월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "선덕왕이 당의 고구려 원정을 돕기 위해 군사를 보낸 사이 백제가 신라 서쪽의 일곱 성을 빼앗았다.",
         "excerpt": null,
         "type": "기록"
       }
@@ -3930,6 +3963,12 @@
     "affiliations": [
       {
         "faction_id": "gog",
+        "from_year": 618,
+        "to_year": 618,
+        "basis": "record"
+      },
+      {
+        "faction_id": "gog",
         "from_year": 642,
         "to_year": 642,
         "basis": "record"
@@ -3939,7 +3978,7 @@
     "roles": [
       "군주"
     ],
-    "bio": "연개소문의 정변이 일어나기 전의 고구려 왕이다.",
+    "bio": "618년 영양왕을 이어 즉위한 고구려 왕이다. 『삼국사기』 영류왕기에는 장성 공사를 연개소문에게 감독하게 했으며 뒤에 그의 정변으로 피살됐다고 기록돼 있다.",
     "stats": {
       "leadership": null,
       "martial": null,
@@ -3950,32 +3989,80 @@
     "stats_provenance": {
       "kind": "unknown"
     },
-    "historicity": "U",
+    "historicity": "A",
     "sources": [
       {
-        "title": "삼국사기 · 연개소문과 김춘추",
-        "url": "https://db.history.go.kr/id/sg_021r_0020_0092",
-        "locator": "642",
-        "edition": "국사편찬위원회 한국 고대 사료 DB",
-        "accessed_on": null,
-        "status": "candidate",
-        "claim": null,
+        "title": "삼국사기 권20 고구려본기8 영류왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_020_0030_0010",
+        "locator": "영류왕 즉위(618) 9월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "영양왕 사후 영류왕이 즉위했다.",
         "excerpt": null,
-        "type": "정사"
+        "type": "기록"
       },
       {
-        "title": "삼국사기 고구려본기",
-        "url": "https://db.history.go.kr/ancient/",
-        "locator": null,
-        "edition": "국사편찬위원회 한국 고대 사료 DB",
-        "accessed_on": null,
-        "status": "candidate",
-        "claim": null,
+        "title": "고을덕 묘지명",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=gskh_001_0030_0070_0020",
+        "locator": "조부 고잠의 관력 부분",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 교감 판독문",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "고잠의 관력에 건무태왕(建武太王)이라는 왕호가 나온다.",
+        "excerpt": null,
+        "type": "금석문"
+      },
+      {
+        "title": "삼국사기 권20 고구려본기8 영류왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_020r_0030_0010",
+        "locator": "영류왕 즉위 기사 주석 1·2",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 국역·주석",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "국역은 영류왕의 이름을 건무로 읽고 주석은 고을덕 묘지의 건무태왕 표기를 설명한다.",
+        "excerpt": null,
+        "type": "기록"
+      },
+      {
+        "title": "삼국사기 권20 고구려본기8 영류왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_020_0030_0230",
+        "locator": "영류왕 25년(642) 정월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "왕이 서부대인 연개소문에게 장성 공사를 감독하도록 명했다.",
+        "excerpt": null,
+        "type": "기록"
+      },
+      {
+        "title": "삼국사기 권20 고구려본기8 영류왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_020_0030_0240",
+        "locator": "영류왕 25년(642) 10월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "고구려본기는 연개소문이 영류왕을 시해했다고 기록했다.",
+        "excerpt": null,
+        "type": "기록"
+      },
+      {
+        "title": "삼국사기 권20 고구려본기8 영류왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_020r_0030_0240",
+        "locator": "영류왕 25년(642) 10월 기사 주석",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 국역·주석",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "국역 주석은 일본서기와 자치통감의 정변 시점이 다름을 지적한다.",
         "excerpt": null,
         "type": "기록"
       }
     ],
     "availability": [
+      [
+        618,
+        618
+      ],
       [
         642,
         642
@@ -3989,7 +4076,8 @@
     "legacy_id": "영류왕",
     "legacy_site": null,
     "notes": [
-      "생몰년 필드는 연표 참고값이며 열전의 확인 등급과 별도로 판본 대조가 필요하다."
+      "생몰년 필드는 연표 참고값이며 열전의 확인 등급과 별도로 판본 대조가 필요하다.",
+      "왕위 계승과 군주로서의 명령을 대조했다. 사망년은 『삼국사기』 편년을 따랐다. 정변의 정확한 발생 시점은 사료마다 다르다."
     ]
   },
   {
@@ -5109,7 +5197,7 @@
     "roles": [
       "왕족·외교 인물"
     ],
-    "bio": "대야성 함락 뒤 고구려에 도움을 구하러 갔으며 뒤에 태종무열왕이 되었다.",
+    "bio": "642년 대야성 함락 뒤 이찬 김춘추는 선덕왕의 허락을 받아 고구려에 원군을 청하러 갔다. 654년 진덕왕의 뒤를 이어 태종무열왕으로 즉위했다.",
     "stats": {
       "leadership": null,
       "martial": null,
@@ -5120,27 +5208,38 @@
     "stats_provenance": {
       "kind": "unknown"
     },
-    "historicity": "U",
+    "historicity": "A",
     "sources": [
       {
-        "title": "삼국사기 · 김춘추와 대야성",
-        "url": "https://db.history.go.kr/id/sg_041r_0020_0130",
-        "locator": "642",
-        "edition": "국사편찬위원회 한국 고대 사료 DB",
-        "accessed_on": null,
-        "status": "candidate",
-        "claim": null,
+        "title": "삼국사기 권5 신라본기5 선덕왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_005_0020_0330",
+        "locator": "선덕왕 11년(642) 겨울",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "대야성 함락 뒤 선덕왕이 이찬 김춘추를 고구려로 보내 원군을 청했다.",
         "excerpt": null,
-        "type": "정사"
+        "type": "기록"
       },
       {
-        "title": "삼국사기 신라본기·김유신열전",
-        "url": "https://db.history.go.kr/ancient/",
-        "locator": null,
-        "edition": "국사편찬위원회 한국 고대 사료 DB",
-        "accessed_on": null,
-        "status": "candidate",
-        "claim": null,
+        "title": "삼국사기 권41 열전1 김유신 상",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_041_0020_0130",
+        "locator": "선덕왕 11년(642) 대량주 함락 뒤의 청병 사행",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "춘추가 백제에 맞설 병력을 청하러 고구려에 들어간 경위를 전한다.",
+        "excerpt": null,
+        "type": "기록"
+      },
+      {
+        "title": "삼국사기 권5 신라본기5 태종무열왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_005_0040_0010",
+        "locator": "태종무열왕 즉위(654) 3월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "태종무열왕의 이름은 춘추이며 진덕왕 사후 왕위에 올랐다.",
         "excerpt": null,
         "type": "기록"
       }
@@ -5750,7 +5849,7 @@
     "roles": [
       "군주"
     ],
-    "bio": "645년에 재위한 신라의 왕이다.",
+    "bio": "632년 진평왕의 뒤를 이어 신라 왕위에 오른 덕만이다. 642년 김춘추를 고구려에 보내 원군을 청했고, 645년에는 당의 고구려 원정을 돕기 위해 군사를 보냈다.",
     "stats": {
       "leadership": null,
       "martial": null,
@@ -5761,27 +5860,49 @@
     "stats_provenance": {
       "kind": "unknown"
     },
-    "historicity": "U",
+    "historicity": "A",
     "sources": [
       {
-        "title": "삼국사기 · 선덕왕 즉위",
-        "url": "https://db.history.go.kr/id/sg_005r_0020_0010",
-        "locator": "632–647",
-        "edition": "국사편찬위원회 한국 고대 사료 DB",
-        "accessed_on": null,
-        "status": "candidate",
-        "claim": null,
+        "title": "삼국사기 권5 신라본기5 선덕왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_005_0020_0010",
+        "locator": "선덕왕 원년(632) 정월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "선덕왕의 이름은 덕만이며 진평왕이 죽은 뒤 왕위에 올랐다.",
         "excerpt": null,
-        "type": "정사"
+        "type": "기록"
       },
       {
-        "title": "삼국사기 신라본기",
-        "url": "https://db.history.go.kr/ancient/",
-        "locator": null,
-        "edition": "국사편찬위원회 한국 고대 사료 DB",
-        "accessed_on": null,
-        "status": "candidate",
-        "claim": null,
+        "title": "삼국사기 권5 신라본기5 선덕왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_005_0020_0330",
+        "locator": "선덕왕 11년(642) 겨울",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "대야성 함락 뒤 선덕왕이 이찬 김춘추를 고구려로 보내 원군을 청했다.",
+        "excerpt": null,
+        "type": "기록"
+      },
+      {
+        "title": "삼국사기 권5 신라본기5 선덕왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_005_0020_0440",
+        "locator": "선덕왕 14년(645) 5월",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "선덕왕이 당의 고구려 원정을 돕기 위해 군사를 보낸 사이 백제가 신라 서쪽의 일곱 성을 빼앗았다.",
+        "excerpt": null,
+        "type": "기록"
+      },
+      {
+        "title": "삼국사기 권5 신라본기5 선덕왕기",
+        "url": "https://db.history.go.kr/ancient/level.do?levelId=sg_005_0020_0470",
+        "locator": "선덕왕 16년(647) 정월 8일",
+        "edition": "국사편찬위원회 한국 고대 사료 DB · 원문",
+        "accessed_on": "2026-12-31",
+        "status": "checked",
+        "claim": "선덕왕의 죽음과 낭산 장사를 기록했다.",
         "excerpt": null,
         "type": "기록"
       }
